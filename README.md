@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=560&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Python+%7C+Flask+%7C+PostgreSQL;Backend%2C+Automa%C3%A7%C3%A3o+e+Dados;Em+busca+de+est%C3%A1gio+em+tecnologia)](https://github.com/pedrovitortorres15-byte)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=560&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Python+%7C+SQL+%7C+PostgreSQL;Backend%2C+Automa%C3%A7%C3%A3o+e+Dados;Em+busca+de+est%C3%A1gio+em+tecnologia)](https://github.com/pedrovitortorres15-byte)
 
 ![Local](https://img.shields.io/badge/📍_Maceió,_AL-302b63?style=for-the-badge)
 ![Curso](https://img.shields.io/badge/🎓_Sistemas_de_Informação_·_CESMAC-4c1d95?style=for-the-badge)
@@ -17,7 +17,7 @@
 Sou estudante de **Sistemas de Informação no CESMAC (Maceió-AL)** e desenvolvedor freelancer. Gosto de resolver problemas reais de organização: processos ineficientes, sistemas lentos ou que falham. Meu foco está em **backend, banco de dados e automação**, sempre com atenção a **segurança** e **acessibilidade** desde o início do projeto.
 
 - 🎯 Buscando **estágio em tecnologia** em Maceió
-- 🔭 Estudando APIs REST, SQLAlchemy, segurança da informação e Power BI
+- 🔭 Estudando APIs REST, SQLAlchemy e segurança da informação
 - 🔌 Também curto hardware: Arduino e simulações no Tinkercad
 - 🌱 Usando IA para ganhar produtividade e construir produtos digitais
 
@@ -35,12 +35,9 @@ Sou estudante de **Sistemas de Informação no CESMAC (Maceió-AL)** e desenvolv
 
 **Backend, dados e web**
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 **Ferramentas**
 
@@ -58,9 +55,9 @@ Sou estudante de **Sistemas de Informação no CESMAC (Maceió-AL)** e desenvolv
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| 🏥 **Sistema de clínica e agendamento** | Gestão de pacientes, agenda e prontuários, com modelagem MER/DER e documentação ABNT | Python · Flask · PostgreSQL |
+| 🏥 **Sistema de clínica e agendamento** | Gestão de pacientes, agenda e prontuários, com modelagem MER/DER e documentação ABNT | Python · PostgreSQL |
 | 🧠 **Plataforma para psicóloga** | Backend com CRUD para organizar pacientes (projeto acadêmico) | Python · PostgreSQL |
-| 🎨 **Projetos criativos e web** | Apps e sites autorais com interface moderna | Next.js |
+| 🎨 **Projetos criativos e web** | Apps e sites autorais com interface moderna | JavaScript |
 
 > Muitos projetos são privados (clientes e trabalhos acadêmicos). Os repositórios públicos abaixo mostram minha evolução nas disciplinas de programação.
 
