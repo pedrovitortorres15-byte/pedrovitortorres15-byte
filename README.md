@@ -18,7 +18,7 @@ Sou estudante de **Sistemas de Informação no CESMAC (Maceió-AL)** e desenvolv
 
 - 🎯 Buscando **estágio em tecnologia** em Maceió
 - 🔭 Estudando APIs REST, SQLAlchemy, segurança da informação e Power BI
-- 🔌 Também curto hardware: Arduino, C++ e simulações no Tinkercad
+- 🔌 Também curto hardware: Arduino e simulações no Tinkercad
 - 🌱 Usando IA para ganhar produtividade e construir produtos digitais
 
 ---
@@ -29,10 +29,7 @@ Sou estudante de **Sistemas de Informação no CESMAC (Maceió-AL)** e desenvolv
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
@@ -43,7 +40,6 @@ Sou estudante de **Sistemas de Informação no CESMAC (Maceió-AL)** e desenvolv
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 **Ferramentas**
@@ -64,8 +60,7 @@ Sou estudante de **Sistemas de Informação no CESMAC (Maceió-AL)** e desenvolv
 |---|---|---|
 | 🏥 **Sistema de clínica e agendamento** | Gestão de pacientes, agenda e prontuários, com modelagem MER/DER e documentação ABNT | Python · Flask · PostgreSQL |
 | 🧠 **Plataforma para psicóloga** | Backend com CRUD para organizar pacientes (projeto acadêmico) | Python · PostgreSQL |
-| 🩺 **Medupy** | Aplicação de saúde em desenvolvimento | TypeScript |
-| 🎨 **Projetos criativos e web** | Apps e sites autorais com interface moderna | TypeScript · Next.js |
+| 🎨 **Projetos criativos e web** | Apps e sites autorais com interface moderna | Next.js |
 
 > Muitos projetos são privados (clientes e trabalhos acadêmicos). Os repositórios públicos abaixo mostram minha evolução nas disciplinas de programação.
 
